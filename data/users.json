@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "name": "Administrador",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "usuario",
+      "password": "usuario123",
+      "name": "Usuario Estándar",
+      "role": "usuario"
+    },
+    {
+      "id": "3",
+      "username": "garcia",
+      "password": "garcia123",
+      "name": "Camila García",
+      "role": "usuario"
+    }
+  ]
+}
